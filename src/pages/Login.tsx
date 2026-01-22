@@ -48,7 +48,7 @@ const Login = () => {
             <Calendar className="w-8 h-8 text-primary-foreground" />
           </div>
           <div>
-            <CardTitle className="text-2xl font-bold">Content Planner</CardTitle>
+            <CardTitle className="text-2xl font-bold">Content Planner - Astex AI</CardTitle>
             <CardDescription className="text-muted-foreground">
               Plan and manage your social media content
             </CardDescription>
@@ -92,8 +92,8 @@ const Login = () => {
           </form>
           <div className="mt-6 p-4 bg-muted/50 rounded-lg">
             <p className="text-xs text-muted-foreground text-center">
-              <strong>Demo Credentials:</strong><br />
-              Username: astexai | Password: Astex@0119
+              <strong>Designed & Developed by Astex AI</strong><br />
+              {/* Username: astexai | Password: Astex@0119 */}
             </p>
           </div>
         </CardContent>
